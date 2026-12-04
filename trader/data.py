@@ -72,7 +72,7 @@ _CLOSE = {"JP": ("Asia/Tokyo", 15, 50), "US": ("America/New_York", 16, 20)}
 def drop_unfinished_bar(df: pd.DataFrame, ticker: str, now: pd.Timestamp | None = None) -> pd.DataFrame:
     """取引時間中に取得すると、最後の行が「今日の途中の値」になる。その行を落とす (為替は対象外)。
 
-    定期実行 (平日 16:19 JST) では日米とも引けた後なので何も落ちない。夜に手で prep を走らせたときなどに、
+    定期実行 (火〜金 8:13 JST) では米国は引けた後、日本は寄り付き前なので何も落ちない。夜に手で prep を走らせたときなどに、
     米国株の途中の値で売買シグナルが出るのを防ぐ。"""
     if df.empty or ticker.endswith("=X"):
         return df
