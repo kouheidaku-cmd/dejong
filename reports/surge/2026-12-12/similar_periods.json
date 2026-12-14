@@ -1,0 +1,577 @@
+{
+  "period": [
+    "2005-06-01",
+    "2026-12-11"
+  ],
+  "band": [
+    -0.07,
+    -0.02
+  ],
+  "latest": {
+    "date": "2026-12-11",
+    "sp500": 7066.2,
+    "sma200": 7388.7,
+    "gap": -0.0436
+  },
+  "h4m_by_start": {
+    "all": {
+      "n": 5512,
+      "median": 0.0593,
+      "p_ge_20": 0.2065,
+      "p_ge_10": 0.3777,
+      "p_lt_0": 0.3117,
+      "p_le_m10": 0.1321,
+      "p05": -0.1726,
+      "worst": -0.2956
+    },
+    "above_sma200": {
+      "n": 4286,
+      "median": 0.0695,
+      "p_ge_20": 0.2203,
+      "p_ge_10": 0.4134,
+      "p_lt_0": 0.315,
+      "p_le_m10": 0.1489,
+      "p05": -0.1809,
+      "worst": -0.2956
+    },
+    "similar": {
+      "n": 451,
+      "median": 0.0211,
+      "p_ge_20": 0.1552,
+      "p_ge_10": 0.2639,
+      "p_lt_0": 0.3614,
+      "p_le_m10": 0.0909,
+      "p05": -0.1301,
+      "worst": -0.1792
+    }
+  },
+  "recovery_from_similar": {
+    "n_starts": 451,
+    "p_recovered_within_4m": 0.8448,
+    "median_trading_days": 15.0,
+    "median_calendar_days": 21.0
+  },
+  "target_3m": {
+    "target": 0.203,
+    "all": {
+      "n": 5534,
+      "p_ge_target": 0.1482,
+      "p_ge_10": 0.3224,
+      "p_lt_0": 0.3359,
+      "median": 0.044
+    },
+    "similar": {
+      "n": 451,
+      "p_ge_target": 0.1175,
+      "p_ge_10": 0.2195,
+      "p_lt_0": 0.3947,
+      "median": 0.0198
+    }
+  },
+  "by_month": [
+    {
+      "month": "2006-06",
+      "first_day": "2006-06-12",
+      "days_in_band": 3,
+      "surge_4m": 0.056,
+      "index_5050_4m": 0.1263,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2006-07",
+      "first_day": "2006-07-14",
+      "days_in_band": 4,
+      "surge_4m": 0.0737,
+      "index_5050_4m": 0.1213,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2007-08",
+      "first_day": "2007-08-14",
+      "days_in_band": 3,
+      "surge_4m": 0.3016,
+      "index_5050_4m": -0.0355,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2007-11",
+      "first_day": "2007-11-09",
+      "days_in_band": 10,
+      "surge_4m": -0.1157,
+      "index_5050_4m": -0.1684,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2007-12",
+      "first_day": "2007-12-17",
+      "days_in_band": 4,
+      "surge_4m": -0.1523,
+      "index_5050_4m": -0.1239,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2008-01",
+      "first_day": "2008-01-02",
+      "days_in_band": 9,
+      "surge_4m": -0.1307,
+      "index_5050_4m": -0.0618,
+      "recovered_within_4m": false
+    },
+    {
+      "month": "2008-02",
+      "first_day": "2008-02-01",
+      "days_in_band": 6,
+      "surge_4m": 0.0946,
+      "index_5050_4m": 0.0205,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2008-03",
+      "first_day": "2008-03-25",
+      "days_in_band": 1,
+      "surge_4m": 0.0533,
+      "index_5050_4m": 0.0359,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2008-04",
+      "first_day": "2008-04-01",
+      "days_in_band": 19,
+      "surge_4m": 0.0345,
+      "index_5050_4m": 0.0337,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2008-05",
+      "first_day": "2008-05-07",
+      "days_in_band": 9,
+      "surge_4m": -0.0506,
+      "index_5050_4m": -0.1039,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2008-06",
+      "first_day": "2008-06-02",
+      "days_in_band": 16,
+      "surge_4m": -0.0761,
+      "index_5050_4m": -0.1724,
+      "recovered_within_4m": false
+    },
+    {
+      "month": "2008-07",
+      "first_day": "2008-07-30",
+      "days_in_band": 1,
+      "surge_4m": -0.0399,
+      "index_5050_4m": -0.3466,
+      "recovered_within_4m": false
+    },
+    {
+      "month": "2008-08",
+      "first_day": "2008-08-05",
+      "days_in_band": 17,
+      "surge_4m": 0.0,
+      "index_5050_4m": -0.3847,
+      "recovered_within_4m": false
+    },
+    {
+      "month": "2008-09",
+      "first_day": "2008-09-01",
+      "days_in_band": 6,
+      "surge_4m": 0.0,
+      "index_5050_4m": -0.3262,
+      "recovered_within_4m": false
+    },
+    {
+      "month": "2009-05",
+      "first_day": "2009-05-04",
+      "days_in_band": 16,
+      "surge_4m": 0.0657,
+      "index_5050_4m": 0.0884,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2010-05",
+      "first_day": "2010-05-20",
+      "days_in_band": 4,
+      "surge_4m": 0.1299,
+      "index_5050_4m": -0.006,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2010-06",
+      "first_day": "2010-06-01",
+      "days_in_band": 10,
+      "surge_4m": 0.0765,
+      "index_5050_4m": -0.0247,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2010-07",
+      "first_day": "2010-07-07",
+      "days_in_band": 8,
+      "surge_4m": 0.1718,
+      "index_5050_4m": 0.0536,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2010-08",
+      "first_day": "2010-08-11",
+      "days_in_band": 15,
+      "surge_4m": 0.3615,
+      "index_5050_4m": 0.1103,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2010-09",
+      "first_day": "2010-09-01",
+      "days_in_band": 3,
+      "surge_4m": 0.2084,
+      "index_5050_4m": 0.1382,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2011-08",
+      "first_day": "2011-08-02",
+      "days_in_band": 6,
+      "surge_4m": -0.1093,
+      "index_5050_4m": -0.0617,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2011-09",
+      "first_day": "2011-09-01",
+      "days_in_band": 6,
+      "surge_4m": 0.0012,
+      "index_5050_4m": 0.0005,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2011-10",
+      "first_day": "2011-10-10",
+      "days_in_band": 12,
+      "surge_4m": 0.009,
+      "index_5050_4m": 0.0937,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2011-11",
+      "first_day": "2011-11-01",
+      "days_in_band": 11,
+      "surge_4m": 0.0551,
+      "index_5050_4m": 0.1386,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2011-12",
+      "first_day": "2011-12-08",
+      "days_in_band": 6,
+      "surge_4m": 0.095,
+      "index_5050_4m": 0.1303,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2012-11",
+      "first_day": "2012-11-14",
+      "days_in_band": 2,
+      "surge_4m": 0.3433,
+      "index_5050_4m": 0.391,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2014-10",
+      "first_day": "2014-10-15",
+      "days_in_band": 2,
+      "surge_4m": 0.1553,
+      "index_5050_4m": 0.2219,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2015-08",
+      "first_day": "2015-08-20",
+      "days_in_band": 6,
+      "surge_4m": -0.0829,
+      "index_5050_4m": -0.0389,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2015-09",
+      "first_day": "2015-09-02",
+      "days_in_band": 17,
+      "surge_4m": -0.0505,
+      "index_5050_4m": 0.0319,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2015-10",
+      "first_day": "2015-10-01",
+      "days_in_band": 11,
+      "surge_4m": -0.1076,
+      "index_5050_4m": 0.0023,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2015-11",
+      "first_day": "2015-11-13",
+      "days_in_band": 1,
+      "surge_4m": -0.1315,
+      "index_5050_4m": -0.1012,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2015-12",
+      "first_day": "2015-12-11",
+      "days_in_band": 2,
+      "surge_4m": -0.1569,
+      "index_5050_4m": -0.1093,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2016-01",
+      "first_day": "2016-01-04",
+      "days_in_band": 11,
+      "surge_4m": -0.1332,
+      "index_5050_4m": -0.1066,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2016-02",
+      "first_day": "2016-02-01",
+      "days_in_band": 14,
+      "surge_4m": 0.0082,
+      "index_5050_4m": -0.0287,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2016-03",
+      "first_day": "2016-03-01",
+      "days_in_band": 1,
+      "surge_4m": 0.0729,
+      "index_5050_4m": -0.0281,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2018-10",
+      "first_day": "2018-10-24",
+      "days_in_band": 5,
+      "surge_4m": -0.0484,
+      "index_5050_4m": 0.0086,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2018-11",
+      "first_day": "2018-11-14",
+      "days_in_band": 8,
+      "surge_4m": -0.0037,
+      "index_5050_4m": 0.0105,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2018-12",
+      "first_day": "2018-12-04",
+      "days_in_band": 9,
+      "surge_4m": 0.082,
+      "index_5050_4m": 0.0235,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2019-01",
+      "first_day": "2019-01-08",
+      "days_in_band": 17,
+      "surge_4m": 0.0679,
+      "index_5050_4m": 0.0948,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2020-02",
+      "first_day": "2020-02-27",
+      "days_in_band": 2,
+      "surge_4m": -0.0278,
+      "index_5050_4m": 0.0109,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2020-03",
+      "first_day": "2020-03-06",
+      "days_in_band": 2,
+      "surge_4m": 0.1337,
+      "index_5050_4m": 0.092,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2020-04",
+      "first_day": "2020-04-14",
+      "days_in_band": 8,
+      "surge_4m": 0.294,
+      "index_5050_4m": 0.184,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2020-05",
+      "first_day": "2020-05-01",
+      "days_in_band": 12,
+      "surge_4m": 0.5366,
+      "index_5050_4m": 0.2085,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2022-01",
+      "first_day": "2022-01-26",
+      "days_in_band": 2,
+      "surge_4m": 0.0521,
+      "index_5050_4m": 0.0319,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2022-02",
+      "first_day": "2022-02-18",
+      "days_in_band": 6,
+      "surge_4m": 0.0892,
+      "index_5050_4m": -0.0035,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2022-03",
+      "first_day": "2022-03-01",
+      "days_in_band": 11,
+      "surge_4m": 0.0536,
+      "index_5050_4m": 0.0167,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2022-04",
+      "first_day": "2022-04-12",
+      "days_in_band": 8,
+      "surge_4m": -0.0476,
+      "index_5050_4m": 0.0381,
+      "recovered_within_4m": false
+    },
+    {
+      "month": "2022-05",
+      "first_day": "2022-05-04",
+      "days_in_band": 3,
+      "surge_4m": -0.0139,
+      "index_5050_4m": 0.0098,
+      "recovered_within_4m": false
+    },
+    {
+      "month": "2022-06",
+      "first_day": "2022-06-02",
+      "days_in_band": 2,
+      "surge_4m": -0.0293,
+      "index_5050_4m": -0.0281,
+      "recovered_within_4m": false
+    },
+    {
+      "month": "2022-07",
+      "first_day": "2022-07-28",
+      "days_in_band": 2,
+      "surge_4m": 0.0412,
+      "index_5050_4m": 0.0088,
+      "recovered_within_4m": false
+    },
+    {
+      "month": "2022-08",
+      "first_day": "2022-08-01",
+      "days_in_band": 16,
+      "surge_4m": 0.0625,
+      "index_5050_4m": 0.02,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2022-09",
+      "first_day": "2022-09-07",
+      "days_in_band": 4,
+      "surge_4m": 0.0245,
+      "index_5050_4m": -0.0716,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2022-10",
+      "first_day": "2022-10-25",
+      "days_in_band": 4,
+      "surge_4m": -0.0294,
+      "index_5050_4m": -0.0283,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2022-11",
+      "first_day": "2022-11-01",
+      "days_in_band": 10,
+      "surge_4m": -0.0068,
+      "index_5050_4m": -0.0101,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2022-12",
+      "first_day": "2022-12-06",
+      "days_in_band": 15,
+      "surge_4m": -0.0702,
+      "index_5050_4m": -0.0025,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2023-01",
+      "first_day": "2023-01-03",
+      "days_in_band": 5,
+      "surge_4m": -0.0093,
+      "index_5050_4m": 0.1069,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2023-10",
+      "first_day": "2023-10-26",
+      "days_in_band": 2,
+      "surge_4m": 0.7454,
+      "index_5050_4m": 0.2569,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2025-03",
+      "first_day": "2025-03-10",
+      "days_in_band": 8,
+      "surge_4m": 0.1851,
+      "index_5050_4m": 0.0992,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2025-04",
+      "first_day": "2025-04-01",
+      "days_in_band": 11,
+      "surge_4m": 0.2498,
+      "index_5050_4m": 0.1433,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2025-05",
+      "first_day": "2025-05-01",
+      "days_in_band": 3,
+      "surge_4m": 0.2691,
+      "index_5050_4m": 0.1729,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2026-03",
+      "first_day": "2026-03-20",
+      "days_in_band": 4,
+      "surge_4m": 0.2934,
+      "index_5050_4m": 0.2201,
+      "recovered_within_4m": true
+    },
+    {
+      "month": "2026-11",
+      "first_day": "2026-11-19",
+      "days_in_band": 5,
+      "surge_4m": null,
+      "index_5050_4m": null,
+      "recovered_within_4m": null
+    },
+    {
+      "month": "2026-12",
+      "first_day": "2026-12-07",
+      "days_in_band": 3,
+      "surge_4m": null,
+      "index_5050_4m": null,
+      "recovered_within_4m": null
+    }
+  ]
+}
