@@ -302,3 +302,45 @@ def test_load_account_reads_shared_state(tmp_path: Path):
     assert a.nisa_remaining == 70000
     (tmp_path / "STOP").write_text("")
     assert load_account(tmp_path).stopped
+
+
+# ---------------------------------------------------------------- 検証用: 買えない間の現金を指数の投信で持つ (Park)
+
+def _park(panel, frac=1.0, settle=5):
+    px = panel.index_close["USD"] * 0.1
+    return backtest.Park(px=px, traded=np.ones(len(px), dtype=bool), frac=frac, settle=settle)
+
+
+def test_park_zero_is_same_as_no_park():
+    panel = make_panel()
+    a = backtest.run(panel, P)
+    b = backtest.run(panel, P, park=_park(panel, frac=0.0))
+    assert np.allclose(a.equity.to_numpy(), b.equity.to_numpy()) and b.park_orders == 0
+
+
+def test_park_buys_index_only_while_regime_off():
+    panel = make_panel(index_drift=-0.001)      # ずっと長期線の下 → 株は買わず、現金を投信で持つ
+    r = backtest.run(panel, P, park=_park(panel))
+    assert len(r.trades) == 0
+    assert r.park.iloc[-1] == pytest.approx(1 - P.cash_buffer, abs=0.02)
+    idx = panel.index_close["USD"]
+    i = len(idx) - len(r.equity)
+    assert r.equity.iloc[-1] < r.equity.iloc[0] * 0.98    # 指数が下がった分だけ減る
+    assert r.equity.iloc[-1] > r.equity.iloc[0] * idx[-1] / idx[i]
+
+
+def test_park_sells_when_regime_turns_on_and_cash_waits_for_settlement():
+    panel = make_panel()
+    n = len(panel.dates)
+    idx = np.concatenate([1000 * np.exp(-0.002 * np.arange(250)), 1000 * np.exp(-0.5) * np.exp(0.004 * np.arange(1, n - 249))])
+    panel.index_close["USD"] = idx.copy()
+    panel.index_close["JPY"] = idx.copy()
+    r = backtest.run(panel, P, park=_park(panel, settle=5))
+    assert r.park.max() > 0.5 and r.park.iloc[-1] == 0.0
+    feat = strategy.compute_features(panel, P)
+    on_day = next(k for k in range(250, n) if feat.risk_on[k, 0])
+    held = r.exposure[r.exposure > 0]
+    assert len(held) and held.index[0] >= panel.dates[on_day + 5]   # 投信の代金が届くまで株は買えない
+    # 投信の売却代金を待つ間も資産から消えない
+    k = r.equity.index.get_loc(panel.dates[on_day + 2])
+    assert r.equity.iloc[k] > 0.8 * r.equity.iloc[k - 3]

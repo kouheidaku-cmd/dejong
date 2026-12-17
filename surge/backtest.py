@@ -23,11 +23,27 @@ YEAR = 260
 
 
 @dataclass
+class Park:
+    """検証用 (本番では使っていない): 米国の指数が200日線の下で新規に買えない間、使っていない現金を指数の投資信託で持つ。
+
+    px は投信の値段 (円、パネルの日付にそろえて休場日は前の値)、traded は米国が開いていた日。
+    判定日の翌営業日に注文し、その日の米国の終値で約定する。売った代金が使えるのは判定日から settle 営業日後。
+    """
+    px: np.ndarray
+    traded: np.ndarray
+    frac: float = 1.0         # 投信の目標額 = frac × (現金 + 投信 − 総資産 × cash_buffer)
+    settle: int = 5
+    min_trade: float = 0.01   # 目標との差が総資産のこの割合未満なら買い足さない
+
+
+@dataclass
 class Result:
     equity: pd.Series
     trades: pd.DataFrame      # 1往復 = 1行
     exposure: pd.Series       # 株の割合
     params: Params
+    park: pd.Series | None = None   # 投信の割合 (Park を使ったときだけ)
+    park_orders: int = 0            # 投信の注文の回数
 
     def stats(self) -> dict:
         return {**stats(self.equity), "trades": int(len(self.trades)),
@@ -50,7 +66,7 @@ def size_order(budget: float, px_jpy: float, cap: float, cash_avail: float, inte
 
 def run(panel: Panel, p: Params, start: str | None = None, end: str | None = None, capital: float = 400_000.0,
         cost: float = 0.002, integer: bool = True, feat: Features | None = None,
-        max_weight_mult: float = 1.3, buy_patience: int = 3) -> Result:
+        max_weight_mult: float = 1.3, buy_patience: int = 3, park: Park | None = None) -> Result:
     feat = feat or compute_features(panel, p)
     dates = panel.dates
     i0 = int(dates.searchsorted(pd.Timestamp(start))) if start else 0
@@ -65,6 +81,11 @@ def run(panel: Panel, p: Params, start: str | None = None, end: str | None = Non
     pend_buy: list[list] = []                              # [列, 残り日数, 金額の倍率]
     eq_prev = capital
     eq, expo, trades = [], [], []
+    usd_col = next((j for j in range(len(panel.tickers)) if not is_jp[j]), None)
+    units = 0.0                  # 投信の口数
+    park_order = None            # (判定日, "buy" 円 / "sell")
+    receivable = []              # [(使えるようになる日, 円)]
+    parked, n_park = [], 0
 
     def sell(i, j, qty, reason):
         nonlocal cash
@@ -104,6 +125,22 @@ def run(panel: Panel, p: Params, start: str | None = None, end: str | None = Non
         return True
 
     for i in range(i0, i1):
+        if park is not None:
+            # --- 投信: 受け渡し日が来た代金を現金に。前日までの注文を米国の終値で約定
+            cash += sum(a for d, a in receivable if d <= i)
+            receivable = [(d, a) for d, a in receivable if d > i]
+            if park_order and park.traded[i] and i > park_order[0]:
+                d0, what, amount = park_order
+                if what == "buy":
+                    amount = min(amount, cash)
+                    units += amount / park.px[i]
+                    cash -= amount
+                else:
+                    receivable.append((max(i, d0 + park.settle), units * park.px[i]))
+                    units = 0.0
+                    cash += sum(a for d, a in receivable if d <= i)
+                    receivable = [(d, a) for d, a in receivable if d > i]
+                park_order = None
         # --- 寄付き: 前日までに決めた注文を執行
         for jp in (True, False):
             cash_before = cash
@@ -125,10 +162,26 @@ def run(panel: Panel, p: Params, start: str | None = None, end: str | None = Non
                     sell(i, j, qty, reason)
         # --- 引け: 評価
         stock = sum(h.shares * panel.close[i, j] * panel.fx[i, j] for j, h in held.items())
-        eq_now = cash + stock
+        park_val = units * park.px[i] if park is not None else 0.0
+        eq_now = cash + stock + park_val + sum(a for _, a in receivable)
         eq.append(eq_now)
         expo.append(stock / eq_now if eq_now > 0 else 0.0)
+        parked.append(park_val / eq_now if eq_now > 0 else 0.0)
         eq_prev = eq_now
+        if park is not None and usd_col is not None:
+            # --- 投信の判定: 指数が200日線の上に戻ったら全部売る (毎日)。下にいる間は週次で目標額まで買い足す
+            on = bool(feat.risk_on[i, usd_col])
+            if on and park_order and park_order[1] == "buy":
+                park_order = None      # 約定前に上に戻ったら、買いの注文は取り消す
+                n_park -= 1
+            if on and units > 0 and not (park_order and park_order[1] == "sell"):
+                park_order = (i, "sell", 0.0)
+                n_park += 1
+            elif not on and feat.rebalance_day[i] and not park_order:
+                target = park.frac * (cash + park_val - p.cash_buffer * eq_now)
+                if target - park_val >= park.min_trade * eq_now:
+                    park_order = (i, "buy", target - park_val)
+                    n_park += 1
         # --- 判定 (翌営業日の寄付きで執行)
         active = {j: h for j, h in held.items() if j not in pend_sell}
         weights = {j: h.shares * panel.close[i, j] * panel.fx[i, j] / eq_now for j, h in active.items()}
@@ -152,7 +205,7 @@ def run(panel: Panel, p: Params, start: str | None = None, end: str | None = Non
 
     idx = dates[i0:i1]
     return Result(pd.Series(eq, index=idx), pd.DataFrame(trades, columns=["ticker", "entry", "exit", "ret", "pnl", "reason"]),
-                  pd.Series(expo, index=idx), p)
+                  pd.Series(expo, index=idx), p, pd.Series(parked, index=idx) if park is not None else None, n_park)
 
 
 # ---------------------------------------------------------------- 成績
