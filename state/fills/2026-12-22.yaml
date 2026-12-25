@@ -1,0 +1,4 @@
+date: 2026-12-22
+fills:
+  - {ticker: ABBV, side: sell, qty: 1, price: 284.02, fx: 161.46, fee: 2}
+  - {date: 2026-12-23, ticker: KO, side: sell, qty: 2, price: 93.75, fx: 161.44, fee: 2}
