@@ -1,5 +1,5 @@
 {
-  "cash": 281222.2470131836,
+  "cash": 1216.2470131836017,
   "positions": {
     "KO": {
       "qty": 3,
@@ -19,7 +19,7 @@
     }
   },
   "pending": [],
-  "peak_equity": 424127.36,
+  "peak_equity": 144121.36,
   "next_order_id": 22,
   "other_assets": 20521.0,
   "peak_since": null

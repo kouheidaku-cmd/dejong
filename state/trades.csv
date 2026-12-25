@@ -50,3 +50,4 @@ date,id,ticker,side,qty,type,limit_price,status,price,currency,fx,commission,rea
 2026-11-23,,TXN,sell,2,,,filled,290.57,USD,159.2519989013672,0.0,-1242.17,
 2026-12-22,,ABBV,sell,1,,,filled,284.02,USD,161.46,2.0,-1285.61,
 2026-12-23,,KO,sell,2,,,filled,93.75,USD,161.44,2.0,-1245.73,
+2026-12-26,,CASH,withdraw,0,,,cashflow,-280006.0,JPY,,,,"楽天銀行へ出金 (記録上の現金と総合サマリー 12/25 の外貨預り金 1,216円の差)"
