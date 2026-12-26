@@ -1,0 +1,461 @@
+{
+  "date": "2026-12-26",
+  "mode": "weekly",
+  "as_of": {
+    "JPY": "2026-12-25",
+    "USD": "2026-12-24"
+  },
+  "equity": 123972.64946269077,
+  "cash": 1216.2470131836017,
+  "other_assets": 20521.0,
+  "target_per_position": 23554.803397911244,
+  "cap_per_position": 30621.24441728462,
+  "regime": {
+    "USD": {
+      "index": 7430.93017578125,
+      "sma": 7415.902766113281,
+      "risk_on": true
+    },
+    "JPY": {
+      "index": 60615.390625,
+      "sma": 63200.98177734375,
+      "risk_on": false
+    }
+  },
+  "holdings": [
+    {
+      "ticker": "AMGN",
+      "qty": 1,
+      "price": 476.4400024414063,
+      "value": 77092.28308852298,
+      "weight": 0.6218491209363376,
+      "rank": 10,
+      "above_sma": true,
+      "from_high": -0.018357893376041212,
+      "to_stop": -0.23597409387889545,
+      "action": "keep",
+      "reason": ""
+    },
+    {
+      "ticker": "KO",
+      "qty": 3,
+      "price": 94.06999969482422,
+      "value": 45664.11936098419,
+      "weight": 0.3683402714945338,
+      "rank": 21,
+      "above_sma": true,
+      "from_high": -0.049129976898301675,
+      "to_stop": -0.21124866513981455,
+      "action": "sell",
+      "reason": "rank: 順位が 21 位に落ちた (20 位以内なら持ち続ける)"
+    }
+  ],
+  "orders": [
+    {
+      "ticker": "KO",
+      "side": "sell",
+      "qty": 3,
+      "type": "market",
+      "ref_price": 94.06999969482422,
+      "currency": "USD",
+      "amount_jpy": 45664.11936098419,
+      "when": "次に開く米国市場の寄付き (米国株)",
+      "reason": "rank: 順位が 21 位に落ちた (20 位以内なら持ち続ける)"
+    },
+    {
+      "ticker": "CSCO",
+      "side": "buy",
+      "qty": 1,
+      "type": "market",
+      "ref_price": 133.22999572753906,
+      "currency": "USD",
+      "amount_jpy": 21557.813143058447,
+      "when": "次に開く米国市場の寄付き (米国株)",
+      "reason": "entry: 順位 6 位 (スコア +0.42)、3か月 +25%、200日線より上、高値圏",
+      "after_sells": true
+    },
+    {
+      "ticker": "VZ",
+      "side": "buy",
+      "qty": 2,
+      "type": "market",
+      "ref_price": 51.290000915527344,
+      "currency": "USD",
+      "amount_jpy": 16598.368104813853,
+      "when": "次に開く米国市場の寄付き (米国株)",
+      "reason": "entry: 順位 12 位 (スコア +0.25)、3か月 +13%、200日線より上、高値圏",
+      "after_sells": true
+    }
+  ],
+  "skipped": [
+    {
+      "ticker": "PANW",
+      "why": "1株 81,058円が1銘柄の上限 30,621円を超える"
+    },
+    {
+      "ticker": "NET",
+      "why": "1株 64,225円が1銘柄の上限 30,621円を超える"
+    },
+    {
+      "ticker": "CRWD",
+      "why": "1株 42,012円が1銘柄の上限 30,621円を超える"
+    },
+    {
+      "ticker": "ANET",
+      "why": "1株 37,951円が1銘柄の上限 30,621円を超える"
+    },
+    {
+      "ticker": "PLTR",
+      "why": "1株 33,682円が1銘柄の上限 30,621円を超える"
+    },
+    {
+      "ticker": "DIS",
+      "why": "現金が足りず1株も買えない"
+    },
+    {
+      "ticker": "SHOP",
+      "why": "現金が足りず1株も買えない"
+    }
+  ],
+  "ranking": [
+    {
+      "rank": 1,
+      "ticker": "PANW",
+      "group": "software",
+      "score": 0.7708523823350469,
+      "ret_3m": 0.28974539142618005,
+      "vol": 0.6534604364529616,
+      "price_jpy": 81058.22339931039,
+      "eligible": true,
+      "held": false,
+      "why_not": ""
+    },
+    {
+      "rank": 2,
+      "ticker": "DELL",
+      "group": "hardware",
+      "score": 0.5793822634232845,
+      "ret_3m": -0.31388259544692854,
+      "vol": 0.9958973896613894,
+      "price_jpy": 59822.4061284936,
+      "eligible": false,
+      "held": false,
+      "why_not": "200日線の下"
+    },
+    {
+      "rank": 3,
+      "ticker": "NET",
+      "group": "software",
+      "score": 0.5737584618955748,
+      "ret_3m": 0.12678136156251107,
+      "vol": 0.812532578179103,
+      "price_jpy": 64225.232729979325,
+      "eligible": true,
+      "held": false,
+      "why_not": ""
+    },
+    {
+      "rank": 4,
+      "ticker": "CRWD",
+      "group": "software",
+      "score": 0.4984270822049314,
+      "ret_3m": -0.011798643910933326,
+      "vol": 0.6709328625686982,
+      "price_jpy": 42012.0926198829,
+      "eligible": true,
+      "held": false,
+      "why_not": ""
+    },
+    {
+      "rank": 5,
+      "ticker": "ANET",
+      "group": "hardware",
+      "score": 0.4750591706809619,
+      "ret_3m": 0.1561667779772482,
+      "vol": 0.712625590802062,
+      "price_jpy": 37950.68311926327,
+      "eligible": true,
+      "held": false,
+      "why_not": ""
+    },
+    {
+      "rank": 6,
+      "ticker": "CSCO",
+      "group": "hardware",
+      "score": 0.4161207915099098,
+      "ret_3m": 0.2506684411071747,
+      "vol": 0.46683485548857495,
+      "price_jpy": 21557.813143058447,
+      "eligible": true,
+      "held": false,
+      "why_not": ""
+    },
+    {
+      "rank": 7,
+      "ticker": "AMD",
+      "group": "semis",
+      "score": 0.33722148008604674,
+      "ret_3m": -0.20815708428019009,
+      "vol": 0.9646346833569696,
+      "price_jpy": 77846.31364782108,
+      "eligible": false,
+      "held": false,
+      "why_not": "高値から離れすぎ"
+    },
+    {
+      "rank": 8,
+      "ticker": "DIS",
+      "group": "consumer",
+      "score": 0.30285948598455853,
+      "ret_3m": 0.3028048348804149,
+      "vol": 0.23647130122024415,
+      "price_jpy": 22049.713903145166,
+      "eligible": true,
+      "held": false,
+      "why_not": ""
+    },
+    {
+      "rank": 9,
+      "ticker": "PLTR",
+      "group": "software",
+      "score": 0.289661329365203,
+      "ret_3m": 0.11333370221457684,
+      "vol": 0.5672965748336404,
+      "price_jpy": 33682.16322683961,
+      "eligible": true,
+      "held": false,
+      "why_not": ""
+    },
+    {
+      "rank": 10,
+      "ticker": "AMGN",
+      "group": "pharma",
+      "score": 0.2835615836988379,
+      "ret_3m": 0.13112981146298086,
+      "vol": 0.2798886856842869,
+      "price_jpy": 77092.28308852298,
+      "eligible": true,
+      "held": true,
+      "why_not": ""
+    },
+    {
+      "rank": 11,
+      "ticker": "SHOP",
+      "group": "internet",
+      "score": 0.2667259641956738,
+      "ret_3m": 0.21401600001317367,
+      "vol": 0.5766375476124884,
+      "price_jpy": 29124.003831500886,
+      "eligible": true,
+      "held": false,
+      "why_not": ""
+    },
+    {
+      "rank": 12,
+      "ticker": "VZ",
+      "group": "telecom",
+      "score": 0.24687208958003973,
+      "ret_3m": 0.13278842455703854,
+      "vol": 0.28079845967996037,
+      "price_jpy": 8299.184052406927,
+      "eligible": true,
+      "held": false,
+      "why_not": ""
+    },
+    {
+      "rank": 13,
+      "ticker": "MU",
+      "group": "semis",
+      "score": 0.24459428491935453,
+      "ret_3m": -0.2861478224646661,
+      "vol": 0.9741050965609569,
+      "price_jpy": 123005.58846648317,
+      "eligible": false,
+      "held": false,
+      "why_not": "200日線の下"
+    },
+    {
+      "rank": 14,
+      "ticker": "V",
+      "group": "fin_other",
+      "score": 0.24408734413360378,
+      "ret_3m": 0.2250960871162,
+      "vol": 0.23061471495894667,
+      "price_jpy": 72394.96784948977,
+      "eligible": true,
+      "held": false,
+      "why_not": ""
+    },
+    {
+      "rank": 15,
+      "ticker": "CVX",
+      "group": "energy",
+      "score": 0.23202072187742928,
+      "ret_3m": 0.03469830287486353,
+      "vol": 0.2617828213063612,
+      "price_jpy": 33936.20208196225,
+      "eligible": true,
+      "held": false,
+      "why_not": ""
+    },
+    {
+      "rank": 16,
+      "ticker": "PG",
+      "group": "staples",
+      "score": 0.2318586430290431,
+      "ret_3m": 0.19780445560575277,
+      "vol": 0.20444824923899352,
+      "price_jpy": 28557.67231142032,
+      "eligible": true,
+      "held": false,
+      "why_not": ""
+    },
+    {
+      "rank": 17,
+      "ticker": "GILD",
+      "group": "pharma",
+      "score": 0.22897689618065384,
+      "ret_3m": 0.08522871631698514,
+      "vol": 0.3006153771733241,
+      "price_jpy": 26428.265203355113,
+      "eligible": true,
+      "held": false,
+      "why_not": ""
+    },
+    {
+      "rank": 18,
+      "ticker": "MA",
+      "group": "fin_other",
+      "score": 0.22757333911500796,
+      "ret_3m": 0.21815743171320423,
+      "vol": 0.23632871182999368,
+      "price_jpy": 110918.45376269892,
+      "eligible": true,
+      "held": false,
+      "why_not": ""
+    },
+    {
+      "rank": 19,
+      "ticker": "TXN",
+      "group": "semis",
+      "score": 0.2252372278960794,
+      "ret_3m": 0.0476888567999596,
+      "vol": 0.6022903078010741,
+      "price_jpy": 47521.68729003053,
+      "eligible": true,
+      "held": false,
+      "why_not": ""
+    },
+    {
+      "rank": 20,
+      "ticker": "TMO",
+      "group": "health",
+      "score": 0.21661445801914084,
+      "ret_3m": 0.07234949532877266,
+      "vol": 0.30860700529678853,
+      "price_jpy": 117840.64776863903,
+      "eligible": true,
+      "held": false,
+      "why_not": ""
+    },
+    {
+      "rank": 21,
+      "ticker": "KO",
+      "group": "staples",
+      "score": 0.2159851841608856,
+      "ret_3m": 0.08927406394660209,
+      "vol": 0.17707086585069387,
+      "price_jpy": 15221.373120328062,
+      "eligible": true,
+      "held": true,
+      "why_not": ""
+    },
+    {
+      "rank": 22,
+      "ticker": "XOM",
+      "group": "energy",
+      "score": 0.1898847818412047,
+      "ret_3m": -0.001109830805522849,
+      "vol": 0.27639784881946106,
+      "price_jpy": 25915.330951448996,
+      "eligible": true,
+      "held": false,
+      "why_not": ""
+    },
+    {
+      "rank": 23,
+      "ticker": "ABBV",
+      "group": "pharma",
+      "score": 0.1817064752359563,
+      "ret_3m": 0.11822220273367323,
+      "vol": 0.21468358018345823,
+      "price_jpy": 47348.55046876706,
+      "eligible": true,
+      "held": false,
+      "why_not": ""
+    },
+    {
+      "rank": 24,
+      "ticker": "COST",
+      "group": "staples",
+      "score": 0.18116489046912684,
+      "ret_3m": 0.1712822810486534,
+      "vol": 0.19961338512259502,
+      "price_jpy": 170192.33980555087,
+      "eligible": true,
+      "held": false,
+      "why_not": ""
+    },
+    {
+      "rank": 25,
+      "ticker": "BRK-B",
+      "group": "fin_other",
+      "score": 0.1709072157151227,
+      "ret_3m": 0.1701801925216595,
+      "vol": 0.1585580468271395,
+      "price_jpy": 95117.81027807388,
+      "eligible": true,
+      "held": false,
+      "why_not": ""
+    }
+  ],
+  "cash_after": 8724.185126295488,
+  "nisa_remaining": 699126.2984498198,
+  "warnings": [
+    "米国株の終値が 2026-12-24 までしか取れていない (2026-12-25 の分がまだ。祝日でなければ、時間をおいて取り直す)"
+  ],
+  "excluded": [],
+  "params": {
+    "score": "blend",
+    "lookbacks": [
+      63,
+      126,
+      252
+    ],
+    "skip": 0,
+    "top_n": 5,
+    "hold_rank": 20,
+    "entry_sma": 200,
+    "exit_sma": 200,
+    "max_per_group": 2,
+    "liquid_frac": 0.6,
+    "min_history": 280,
+    "markets": [
+      "USD"
+    ],
+    "near_high": 0.15,
+    "high_window": 126,
+    "regime_sma": 200,
+    "regime_exit": false,
+    "breadth_min": null,
+    "trail_stop": 0.25,
+    "cash_buffer": 0.05,
+    "vol_cap": null,
+    "vol_window": 63,
+    "topup_below": 0.6,
+    "trim_above": 0.35,
+    "rebalance": "W",
+    "rebalance_every": 1,
+    "rebalance_offset": 0
+  }
+}
