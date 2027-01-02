@@ -1,10 +1,10 @@
 {
   "start": "2026-10-21",
-  "until": "2026-12-25",
+  "until": "2026-12-31",
   "rules": {
     "s4-combined": {
       "label": "v2 (2026-10-22〜24 の実際の口座のルール)",
-      "return": -0.0344,
+      "return": -0.0356,
       "max_drawdown": 0.0829,
       "trades": 7,
       "open_positions": [
@@ -12,56 +12,63 @@
           "ticker": "7974.T",
           "qty": 13,
           "avg_cost": 8639.631,
-          "close": 9452.0,
-          "unrealized_pct": 0.094
+          "close": 9707.0,
+          "unrealized_pct": 0.1235
         },
         {
           "ticker": "8001.T",
           "qty": 52,
           "avg_cost": 2315.8135,
-          "close": 2330.5,
-          "unrealized_pct": 0.0063
+          "close": 2393.0,
+          "unrealized_pct": 0.0333
         },
         {
           "ticker": "6758.T",
           "qty": 29,
           "avg_cost": 4002.999,
-          "close": 4261.0,
-          "unrealized_pct": 0.0645
+          "close": 4284.0,
+          "unrealized_pct": 0.0702
         },
         {
           "ticker": "V",
           "qty": 1,
           "avg_cost": 67800.5524,
-          "close": 72394.9678,
-          "unrealized_pct": 0.0678
+          "close": 70532.2997,
+          "unrealized_pct": 0.0403
         },
         {
           "ticker": "ABBV",
           "qty": 2,
           "avg_cost": 46559.0354,
-          "close": 47348.5505,
-          "unrealized_pct": 0.017
+          "close": 47230.5234,
+          "unrealized_pct": 0.0144
         },
         {
           "ticker": "MA",
           "qty": 1,
           "avg_cost": 104054.3136,
-          "close": 110918.4538,
-          "unrealized_pct": 0.066
+          "close": 107786.5545,
+          "unrealized_pct": 0.0359
         },
         {
           "ticker": "WMT",
           "qty": 5,
           "avg_cost": 20454.7119,
-          "close": 20179.201,
-          "unrealized_pct": -0.0135
+          "close": 20012.6308,
+          "unrealized_pct": -0.0216
+        },
+        {
+          "ticker": "PG",
+          "qty": 4,
+          "avg_cost": 28622.9894,
+          "close": 28039.7741,
+          "unrealized_pct": -0.0204
         }
       ]
     },
     "v3-earnings-blackout": {
       "label": "採用中 (2026-10-24 から実際の口座のルール v3。採用は 10/24 なので 10/21〜23 の分は後付け)",
-      "return": -0.0344,
+      "return": -0.0356,
       "max_drawdown": 0.0829,
       "trades": 7,
       "open_positions": [
@@ -69,50 +76,57 @@
           "ticker": "7974.T",
           "qty": 13,
           "avg_cost": 8639.631,
-          "close": 9452.0,
-          "unrealized_pct": 0.094
+          "close": 9707.0,
+          "unrealized_pct": 0.1235
         },
         {
           "ticker": "8001.T",
           "qty": 52,
           "avg_cost": 2315.8135,
-          "close": 2330.5,
-          "unrealized_pct": 0.0063
+          "close": 2393.0,
+          "unrealized_pct": 0.0333
         },
         {
           "ticker": "6758.T",
           "qty": 29,
           "avg_cost": 4002.999,
-          "close": 4261.0,
-          "unrealized_pct": 0.0645
+          "close": 4284.0,
+          "unrealized_pct": 0.0702
         },
         {
           "ticker": "V",
           "qty": 1,
           "avg_cost": 67800.5524,
-          "close": 72394.9678,
-          "unrealized_pct": 0.0678
+          "close": 70532.2997,
+          "unrealized_pct": 0.0403
         },
         {
           "ticker": "ABBV",
           "qty": 2,
           "avg_cost": 46559.0354,
-          "close": 47348.5505,
-          "unrealized_pct": 0.017
+          "close": 47230.5234,
+          "unrealized_pct": 0.0144
         },
         {
           "ticker": "MA",
           "qty": 1,
           "avg_cost": 104054.3136,
-          "close": 110918.4538,
-          "unrealized_pct": 0.066
+          "close": 107786.5545,
+          "unrealized_pct": 0.0359
         },
         {
           "ticker": "WMT",
           "qty": 5,
           "avg_cost": 20454.7119,
-          "close": 20179.201,
-          "unrealized_pct": -0.0135
+          "close": 20012.6308,
+          "unrealized_pct": -0.0216
+        },
+        {
+          "ticker": "PG",
+          "qty": 4,
+          "avg_cost": 28622.9894,
+          "close": 28039.7741,
+          "unrealized_pct": -0.0204
         }
       ]
     },
@@ -125,7 +139,7 @@
     },
     "v1": {
       "label": "以前のルール (比較用)",
-      "return": -0.0953,
+      "return": -0.1026,
       "max_drawdown": 0.1304,
       "trades": 10,
       "open_positions": [
@@ -133,42 +147,42 @@
           "ticker": "ABBV",
           "qty": 4,
           "avg_cost": 46124.847,
-          "close": 47348.5505,
-          "unrealized_pct": 0.0265
+          "close": 47230.5234,
+          "unrealized_pct": 0.024
         },
         {
           "ticker": "4502.T",
           "qty": 27,
           "avg_cost": 6847.841,
-          "close": 6962.0,
-          "unrealized_pct": 0.0167
+          "close": 7078.0,
+          "unrealized_pct": 0.0336
         },
         {
           "ticker": "V",
           "qty": 2,
           "avg_cost": 67186.0942,
-          "close": 72394.9678,
-          "unrealized_pct": 0.0775
+          "close": 70532.2997,
+          "unrealized_pct": 0.0498
         },
         {
           "ticker": "PG",
           "qty": 6,
           "avg_cost": 27337.207,
-          "close": 28557.6723,
-          "unrealized_pct": 0.0446
+          "close": 28039.7741,
+          "unrealized_pct": 0.0257
         },
         {
           "ticker": "MA",
           "qty": 1,
           "avg_cost": 103952.2095,
-          "close": 110918.4538,
-          "unrealized_pct": 0.067
+          "close": 107786.5545,
+          "unrealized_pct": 0.0369
         }
       ]
     },
     "swap-gap20": {
       "label": "参考 (v3 + 弱い保有の入れ替え。リターンは大きく上がったが下落の基準が未達。2026-10-24 から追加)",
-      "return": -0.0344,
+      "return": -0.0356,
       "max_drawdown": 0.0829,
       "trades": 7,
       "open_positions": [
@@ -176,56 +190,63 @@
           "ticker": "7974.T",
           "qty": 13,
           "avg_cost": 8639.631,
-          "close": 9452.0,
-          "unrealized_pct": 0.094
+          "close": 9707.0,
+          "unrealized_pct": 0.1235
         },
         {
           "ticker": "8001.T",
           "qty": 52,
           "avg_cost": 2315.8135,
-          "close": 2330.5,
-          "unrealized_pct": 0.0063
+          "close": 2393.0,
+          "unrealized_pct": 0.0333
         },
         {
           "ticker": "6758.T",
           "qty": 29,
           "avg_cost": 4002.999,
-          "close": 4261.0,
-          "unrealized_pct": 0.0645
+          "close": 4284.0,
+          "unrealized_pct": 0.0702
         },
         {
           "ticker": "V",
           "qty": 1,
           "avg_cost": 67800.5524,
-          "close": 72394.9678,
-          "unrealized_pct": 0.0678
+          "close": 70532.2997,
+          "unrealized_pct": 0.0403
         },
         {
           "ticker": "ABBV",
           "qty": 2,
           "avg_cost": 46559.0354,
-          "close": 47348.5505,
-          "unrealized_pct": 0.017
+          "close": 47230.5234,
+          "unrealized_pct": 0.0144
         },
         {
           "ticker": "MA",
           "qty": 1,
           "avg_cost": 104054.3136,
-          "close": 110918.4538,
-          "unrealized_pct": 0.066
+          "close": 107786.5545,
+          "unrealized_pct": 0.0359
         },
         {
           "ticker": "WMT",
           "qty": 5,
           "avg_cost": 20454.7119,
-          "close": 20179.201,
-          "unrealized_pct": -0.0135
+          "close": 20012.6308,
+          "unrealized_pct": -0.0216
+        },
+        {
+          "ticker": "PG",
+          "qty": 4,
+          "avg_cost": 28622.9894,
+          "close": 28039.7741,
+          "unrealized_pct": -0.0204
         }
       ]
     },
     "dip15-trend": {
       "label": "参考 (v3 + AI 半導体の押し目買いの別枠。リターンは増えたが下落の基準が未達。2026-11-10 から追加なので 10/21〜11/10 の分は後付け)",
-      "return": -0.1051,
+      "return": -0.1034,
       "max_drawdown": 0.1466,
       "trades": 13,
       "open_positions": [
@@ -233,70 +254,77 @@
           "ticker": "7974.T",
           "qty": 13,
           "avg_cost": 8639.631,
-          "close": 9452.0,
-          "unrealized_pct": 0.094
+          "close": 9707.0,
+          "unrealized_pct": 0.1235
         },
         {
           "ticker": "8001.T",
           "qty": 52,
           "avg_cost": 2315.8135,
-          "close": 2330.5,
-          "unrealized_pct": 0.0063
+          "close": 2393.0,
+          "unrealized_pct": 0.0333
         },
         {
           "ticker": "6758.T",
           "qty": 29,
           "avg_cost": 4002.999,
-          "close": 4261.0,
-          "unrealized_pct": 0.0645
+          "close": 4284.0,
+          "unrealized_pct": 0.0702
         },
         {
           "ticker": "V",
           "qty": 1,
           "avg_cost": 67800.5524,
-          "close": 72394.9678,
-          "unrealized_pct": 0.0678
+          "close": 70532.2997,
+          "unrealized_pct": 0.0403
         },
         {
           "ticker": "ABBV",
           "qty": 2,
           "avg_cost": 46559.0354,
-          "close": 47348.5505,
-          "unrealized_pct": 0.017
+          "close": 47230.5234,
+          "unrealized_pct": 0.0144
         },
         {
           "ticker": "MA",
           "qty": 1,
           "avg_cost": 104054.3136,
-          "close": 110918.4538,
-          "unrealized_pct": 0.066
+          "close": 107786.5545,
+          "unrealized_pct": 0.0359
         },
         {
           "ticker": "WMT",
           "qty": 5,
           "avg_cost": 20454.7119,
-          "close": 20179.201,
-          "unrealized_pct": -0.0135
+          "close": 20012.6308,
+          "unrealized_pct": -0.0216
         },
         {
           "ticker": "6857.T",
           "qty": 2,
           "avg_cost": 29729.7,
-          "close": 26625.0,
-          "unrealized_pct": -0.1044
+          "close": 27210.0,
+          "unrealized_pct": -0.0848
         },
         {
           "ticker": "6920.T",
           "qty": 1,
           "avg_cost": 39669.63,
-          "close": 37230.0,
-          "unrealized_pct": -0.0615
+          "close": 37700.0,
+          "unrealized_pct": -0.0497
+        },
+        {
+          "ticker": "PG",
+          "qty": 2,
+          "avg_cost": 28622.9894,
+          "close": 28039.7741,
+          "unrealized_pct": -0.0204
         }
       ]
     },
     "atr3": {
       "label": "参考 (v3 + 損切り幅を ATR × 3。2005〜2018年でもリターンは v3 より高かった。2026-11-14 から追加なので 10/21〜11/13 の分は後付け)",
-      "return": -0.0301,
+      "return": -0.0282,
       "max_drawdown": 0.0761,
       "trades": 7,
       "open_positions": [
@@ -304,56 +332,63 @@
           "ticker": "7974.T",
           "qty": 13,
           "avg_cost": 8639.631,
-          "close": 9452.0,
-          "unrealized_pct": 0.094
+          "close": 9707.0,
+          "unrealized_pct": 0.1235
         },
         {
           "ticker": "8001.T",
           "qty": 52,
           "avg_cost": 2315.8135,
-          "close": 2330.5,
-          "unrealized_pct": 0.0063
+          "close": 2393.0,
+          "unrealized_pct": 0.0333
         },
         {
           "ticker": "6758.T",
           "qty": 29,
           "avg_cost": 4002.999,
-          "close": 4261.0,
-          "unrealized_pct": 0.0645
+          "close": 4284.0,
+          "unrealized_pct": 0.0702
         },
         {
           "ticker": "4502.T",
           "qty": 17,
           "avg_cost": 6847.841,
-          "close": 6962.0,
-          "unrealized_pct": 0.0167
+          "close": 7078.0,
+          "unrealized_pct": 0.0336
         },
         {
           "ticker": "ABBV",
           "qty": 2,
           "avg_cost": 46559.0354,
-          "close": 47348.5505,
-          "unrealized_pct": 0.017
+          "close": 47230.5234,
+          "unrealized_pct": 0.0144
         },
         {
           "ticker": "V",
           "qty": 1,
           "avg_cost": 67186.0942,
-          "close": 72394.9678,
-          "unrealized_pct": 0.0775
+          "close": 70532.2997,
+          "unrealized_pct": 0.0498
         },
         {
           "ticker": "PG",
           "qty": 4,
           "avg_cost": 26401.5598,
-          "close": 28557.6723,
-          "unrealized_pct": 0.0817
+          "close": 28039.7741,
+          "unrealized_pct": 0.062
+        },
+        {
+          "ticker": "MA",
+          "qty": 1,
+          "avg_cost": 110944.2667,
+          "close": 107786.5545,
+          "unrealized_pct": -0.0285
         }
       ]
     },
     "v4-draft": {
       "label": "参考 (v3 + ATR × 3 + 弱い保有の入れ替え。入れ替えだけの swap-gap20 より良いかは未確認。2026-11-14 から追加なので 10/21〜11/13 の分は後付け)",
-      "return": -0.0301,
+      "return": -0.0282,
       "max_drawdown": 0.0761,
       "trades": 7,
       "open_positions": [
@@ -361,56 +396,63 @@
           "ticker": "7974.T",
           "qty": 13,
           "avg_cost": 8639.631,
-          "close": 9452.0,
-          "unrealized_pct": 0.094
+          "close": 9707.0,
+          "unrealized_pct": 0.1235
         },
         {
           "ticker": "8001.T",
           "qty": 52,
           "avg_cost": 2315.8135,
-          "close": 2330.5,
-          "unrealized_pct": 0.0063
+          "close": 2393.0,
+          "unrealized_pct": 0.0333
         },
         {
           "ticker": "6758.T",
           "qty": 29,
           "avg_cost": 4002.999,
-          "close": 4261.0,
-          "unrealized_pct": 0.0645
+          "close": 4284.0,
+          "unrealized_pct": 0.0702
         },
         {
           "ticker": "4502.T",
           "qty": 17,
           "avg_cost": 6847.841,
-          "close": 6962.0,
-          "unrealized_pct": 0.0167
+          "close": 7078.0,
+          "unrealized_pct": 0.0336
         },
         {
           "ticker": "ABBV",
           "qty": 2,
           "avg_cost": 46559.0354,
-          "close": 47348.5505,
-          "unrealized_pct": 0.017
+          "close": 47230.5234,
+          "unrealized_pct": 0.0144
         },
         {
           "ticker": "V",
           "qty": 1,
           "avg_cost": 67186.0942,
-          "close": 72394.9678,
-          "unrealized_pct": 0.0775
+          "close": 70532.2997,
+          "unrealized_pct": 0.0498
         },
         {
           "ticker": "PG",
           "qty": 4,
           "avg_cost": 26401.5598,
-          "close": 28557.6723,
-          "unrealized_pct": 0.0817
+          "close": 28039.7741,
+          "unrealized_pct": 0.062
+        },
+        {
+          "ticker": "MA",
+          "qty": 1,
+          "avg_cost": 110944.2667,
+          "close": 107786.5545,
+          "unrealized_pct": -0.0285
         }
       ]
     }
   },
   "index_50_50": {
-    "return": -0.0413,
+    "return": -0.0469,
     "max_drawdown": 0.1139
   }
 }

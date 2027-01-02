@@ -1,0 +1,408 @@
+{
+  "date": "2027-01-02",
+  "mode": "weekly",
+  "as_of": {
+    "JPY": "2026-12-30",
+    "USD": "2026-12-31"
+  },
+  "equity": 123044.61660615384,
+  "cash": 1216.2470131836017,
+  "other_assets": 20521.0,
+  "target_per_position": 23378.47715516923,
+  "cap_per_position": 30392.020301719996,
+  "regime": {
+    "USD": {
+      "index": 7265.60986328125,
+      "sma": 7431.91771484375,
+      "risk_on": false
+    },
+    "JPY": {
+      "index": 61060.4609375,
+      "sma": 63357.64482421875,
+      "risk_on": false
+    }
+  },
+  "holdings": [
+    {
+      "ticker": "AMGN",
+      "qty": 1,
+      "price": 470.3299865722656,
+      "value": 76394.28964758664,
+      "weight": 0.6208665747003996,
+      "rank": 7,
+      "above_sma": true,
+      "from_high": -0.030946779318771656,
+      "to_stop": -0.22604869991272258,
+      "action": "keep",
+      "reason": ""
+    },
+    {
+      "ticker": "KO",
+      "qty": 3,
+      "price": 93.23999786376952,
+      "value": 45434.079945383586,
+      "weight": 0.36924882370767037,
+      "rank": 20,
+      "above_sma": true,
+      "from_high": -0.057519727752237904,
+      "to_stop": -0.20422737527302037,
+      "action": "trim",
+      "reason": "trim: 比率 37% が上限 35% を超えた"
+    }
+  ],
+  "orders": [
+    {
+      "ticker": "KO",
+      "side": "sell",
+      "qty": 1,
+      "type": "market",
+      "ref_price": 93.23999786376952,
+      "currency": "USD",
+      "amount_jpy": 15144.693315127863,
+      "when": "次に開く米国市場の寄付き (米国株)",
+      "reason": "trim: 比率 37% が上限 35% を超えた"
+    }
+  ],
+  "skipped": [],
+  "ranking": [
+    {
+      "rank": 1,
+      "ticker": "PANW",
+      "group": "software",
+      "score": 0.8539971935791931,
+      "ret_3m": 0.26406227398416293,
+      "vol": 0.6556315651714361,
+      "price_jpy": 83515.0888183862,
+      "eligible": false,
+      "held": false,
+      "why_not": "市場の指数が200日線の下"
+    },
+    {
+      "rank": 2,
+      "ticker": "NET",
+      "group": "software",
+      "score": 0.6058658376190916,
+      "ret_3m": 0.14164514954793672,
+      "vol": 0.8163265682043588,
+      "price_jpy": 66661.66646640748,
+      "eligible": false,
+      "held": false,
+      "why_not": "市場の指数が200日線の下"
+    },
+    {
+      "rank": 3,
+      "ticker": "CRWD",
+      "group": "software",
+      "score": 0.5676749483942642,
+      "ret_3m": -0.011369075992425648,
+      "vol": 0.6742695189619322,
+      "price_jpy": 43785.4481061548,
+      "eligible": false,
+      "held": false,
+      "why_not": "市場の指数が200日線の下"
+    },
+    {
+      "rank": 4,
+      "ticker": "DELL",
+      "group": "hardware",
+      "score": 0.49957201691580044,
+      "ret_3m": -0.3516171395902836,
+      "vol": 0.9932695934737988,
+      "price_jpy": 58083.896889813244,
+      "eligible": false,
+      "held": false,
+      "why_not": "市場の指数が200日線の下、200日線の下"
+    },
+    {
+      "rank": 5,
+      "ticker": "CSCO",
+      "group": "hardware",
+      "score": 0.39267432419879816,
+      "ret_3m": 0.19048039285498608,
+      "vol": 0.46781072821691994,
+      "price_jpy": 21815.57023577392,
+      "eligible": false,
+      "held": false,
+      "why_not": "市場の指数が200日線の下"
+    },
+    {
+      "rank": 6,
+      "ticker": "ANET",
+      "group": "hardware",
+      "score": 0.3721515175954133,
+      "ret_3m": 0.10207835185603353,
+      "vol": 0.7144491951088502,
+      "price_jpy": 37036.605679314576,
+      "eligible": false,
+      "held": false,
+      "why_not": "市場の指数が200日線の下"
+    },
+    {
+      "rank": 7,
+      "ticker": "AMGN",
+      "group": "pharma",
+      "score": 0.3184625319433103,
+      "ret_3m": 0.1738709627787849,
+      "vol": 0.26970573311927015,
+      "price_jpy": 76394.28964758664,
+      "eligible": false,
+      "held": true,
+      "why_not": "市場の指数が200日線の下"
+    },
+    {
+      "rank": 8,
+      "ticker": "PLTR",
+      "group": "software",
+      "score": 0.29347519523265037,
+      "ret_3m": 0.11161562867421404,
+      "vol": 0.5686646144135759,
+      "price_jpy": 34197.37990069762,
+      "eligible": false,
+      "held": false,
+      "why_not": "市場の指数が200日線の下"
+    },
+    {
+      "rank": 9,
+      "ticker": "DIS",
+      "group": "consumer",
+      "score": 0.2928789243082226,
+      "ret_3m": 0.2947995203210525,
+      "vol": 0.22606885656780004,
+      "price_jpy": 21622.281706899405,
+      "eligible": false,
+      "held": false,
+      "why_not": "市場の指数が200日線の下"
+    },
+    {
+      "rank": 10,
+      "ticker": "V",
+      "group": "fin_other",
+      "score": 0.25522149336611566,
+      "ret_3m": 0.17671630662685933,
+      "vol": 0.22841654628682395,
+      "price_jpy": 70532.29974192381,
+      "eligible": false,
+      "held": false,
+      "why_not": "市場の指数が200日線の下"
+    },
+    {
+      "rank": 11,
+      "ticker": "VZ",
+      "group": "telecom",
+      "score": 0.2509133489541217,
+      "ret_3m": 0.13312099844318537,
+      "vol": 0.28086898877646066,
+      "price_jpy": 8309.765395137481,
+      "eligible": false,
+      "held": false,
+      "why_not": "市場の指数が200日線の下"
+    },
+    {
+      "rank": 12,
+      "ticker": "AMD",
+      "group": "semis",
+      "score": 0.25004401581462715,
+      "ret_3m": -0.261780775437772,
+      "vol": 0.9629076940280139,
+      "price_jpy": 75751.08010777831,
+      "eligible": false,
+      "held": false,
+      "why_not": "市場の指数が200日線の下、200日線の下"
+    },
+    {
+      "rank": 13,
+      "ticker": "GILD",
+      "group": "pharma",
+      "score": 0.24497008320255556,
+      "ret_3m": 0.1386712244263626,
+      "vol": 0.29657941982386476,
+      "price_jpy": 26612.039405174553,
+      "eligible": false,
+      "held": false,
+      "why_not": "市場の指数が200日線の下"
+    },
+    {
+      "rank": 14,
+      "ticker": "MA",
+      "group": "fin_other",
+      "score": 0.22711657502343482,
+      "ret_3m": 0.17714793280080077,
+      "vol": 0.2337333484806567,
+      "price_jpy": 107786.55453059077,
+      "eligible": false,
+      "held": false,
+      "why_not": "市場の指数が200日線の下"
+    },
+    {
+      "rank": 15,
+      "ticker": "TMO",
+      "group": "health",
+      "score": 0.22335198008691828,
+      "ret_3m": 0.06516907596067467,
+      "vol": 0.29339891054702383,
+      "price_jpy": 117005.91274765134,
+      "eligible": false,
+      "held": false,
+      "why_not": "市場の指数が200日線の下"
+    },
+    {
+      "rank": 16,
+      "ticker": "CVX",
+      "group": "energy",
+      "score": 0.2224299466875923,
+      "ret_3m": 0.05420947009775223,
+      "vol": 0.2647545461078899,
+      "price_jpy": 35063.1161185205,
+      "eligible": false,
+      "held": false,
+      "why_not": "市場の指数が200日線の下"
+    },
+    {
+      "rank": 17,
+      "ticker": "ABBV",
+      "group": "pharma",
+      "score": 0.2077791444703574,
+      "ret_3m": 0.10086329972725316,
+      "vol": 0.213616220749851,
+      "price_jpy": 47230.52342965454,
+      "eligible": false,
+      "held": false,
+      "why_not": "市場の指数が200日線の下"
+    },
+    {
+      "rank": 18,
+      "ticker": "SNOW",
+      "group": "software",
+      "score": 0.20454992190533228,
+      "ret_3m": -0.07725892561989423,
+      "vol": 0.5648548693975929,
+      "price_jpy": 50807.16422818601,
+      "eligible": false,
+      "held": false,
+      "why_not": "市場の指数が200日線の下"
+    },
+    {
+      "rank": 19,
+      "ticker": "PG",
+      "group": "staples",
+      "score": 0.20066488006082514,
+      "ret_3m": 0.19071414979480972,
+      "vol": 0.20027433052276808,
+      "price_jpy": 28039.774140268564,
+      "eligible": false,
+      "held": false,
+      "why_not": "市場の指数が200日線の下"
+    },
+    {
+      "rank": 20,
+      "ticker": "KO",
+      "group": "staples",
+      "score": 0.1854448379140734,
+      "ret_3m": 0.08378153344875416,
+      "vol": 0.1771513945293285,
+      "price_jpy": 15144.693315127863,
+      "eligible": false,
+      "held": true,
+      "why_not": "市場の指数が200日線の下"
+    },
+    {
+      "rank": 21,
+      "ticker": "SHOP",
+      "group": "internet",
+      "score": 0.18215755260951347,
+      "ret_3m": 0.07494847263915494,
+      "vol": 0.5713198808316584,
+      "price_jpy": 27955.31140528992,
+      "eligible": false,
+      "held": false,
+      "why_not": "市場の指数が200日線の下"
+    },
+    {
+      "rank": 22,
+      "ticker": "BRK-B",
+      "group": "fin_other",
+      "score": 0.17859602928773363,
+      "ret_3m": 0.16410184904105596,
+      "vol": 0.15806600782414443,
+      "price_jpy": 95346.2760027051,
+      "eligible": false,
+      "held": false,
+      "why_not": "市場の指数が200日線の下"
+    },
+    {
+      "rank": 23,
+      "ticker": "XOM",
+      "group": "energy",
+      "score": 0.16928665777146498,
+      "ret_3m": 0.0046552175654128725,
+      "vol": 0.27789912222042634,
+      "price_jpy": 26594.172335822135,
+      "eligible": false,
+      "held": false,
+      "why_not": "市場の指数が200日線の下"
+    },
+    {
+      "rank": 24,
+      "ticker": "LLY",
+      "group": "pharma",
+      "score": 0.16508145678231703,
+      "ret_3m": 0.1620303369325724,
+      "vol": 0.3011345019124627,
+      "price_jpy": 215496.77312886715,
+      "eligible": false,
+      "held": false,
+      "why_not": "市場の指数が200日線の下"
+    },
+    {
+      "rank": 25,
+      "ticker": "COST",
+      "group": "staples",
+      "score": 0.154666909500517,
+      "ret_3m": 0.1721487487738831,
+      "vol": 0.19657365511757063,
+      "price_jpy": 170770.87625035644,
+      "eligible": false,
+      "held": false,
+      "why_not": "市場の指数が200日線の下"
+    }
+  ],
+  "cash_after": 16360.940328311464,
+  "nisa_remaining": 699126.2984498198,
+  "warnings": [
+    "米国株の終値が 2026-12-31 までしか取れていない (2027-01-01 の分がまだ。祝日でなければ、時間をおいて取り直す)"
+  ],
+  "excluded": [],
+  "params": {
+    "score": "blend",
+    "lookbacks": [
+      63,
+      126,
+      252
+    ],
+    "skip": 0,
+    "top_n": 5,
+    "hold_rank": 20,
+    "entry_sma": 200,
+    "exit_sma": 200,
+    "max_per_group": 2,
+    "liquid_frac": 0.6,
+    "min_history": 280,
+    "markets": [
+      "USD"
+    ],
+    "near_high": 0.15,
+    "high_window": 126,
+    "regime_sma": 200,
+    "regime_exit": false,
+    "breadth_min": null,
+    "trail_stop": 0.25,
+    "cash_buffer": 0.05,
+    "vol_cap": null,
+    "vol_window": 63,
+    "topup_below": 0.6,
+    "trim_above": 0.35,
+    "rebalance": "W",
+    "rebalance_every": 1,
+    "rebalance_offset": 0
+  }
+}
